@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Divya &amp; Vinod</string>
+    <string name="cd_open_invitation">Open wedding invitation</string>
+    <string name="cd_skip_curtain">Skip opening curtain</string>
+    <string name="cd_toggle_music_play">Play background wedding melody</string>
+    <string name="cd_toggle_music_pause">Pause background wedding melody</string>
+    <string name="cd_bride_portrait">Portrait of bride Divya Sikka</string>
+    <string name="cd_groom_portrait">Portrait of groom Vinod Yadav</string>
+    <string name="cd_close_modal">Close dialog</string>
+    <string name="cd_previous_photo">Previous gallery photo</string>
+    <string name="cd_next_photo">Next gallery photo</string>
+    <string name="cd_venue_pin">Location pin for Maharashtra Mandal</string>
+    <string name="btn_open_invitation">Open Invitation</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_add_calendar">Add to Google Calendar</string>
+    <string name="btn_view_maps">View on Google Maps</string>
+    <string name="btn_get_directions">Get Directions</string>
+    <string name="btn_preview_reply">Preview Reply</string>
+    <string name="btn_confirm_rsvp">Confirm RSVP</string>
+    <string name="msg_rsvp_name_required">Please enter your full name to continue.</string>
+    <string name="msg_rsvp_demo_note">This is a frontend preview confirmation since no live database is connected. You can connect a webhook or API endpoint in WeddingConfig.kt.</string>
+    <string name="msg_no_browser">Unable to open link on this device.</string>
+</resources>
